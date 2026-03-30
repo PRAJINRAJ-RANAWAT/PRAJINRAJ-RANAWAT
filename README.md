@@ -47,13 +47,6 @@ class Prajinraj:
 
 ---
 
-## 🎮 Mini Games — Take a Break!
-
-> **Play Memory Card Flip & Typing Speed Test right in your browser!**
->
-> 👉 **[Launch Games](https://YOUR_USERNAME.github.io/YOUR_USERNAME/)** ← replace with your GitHub Pages link
-
----
 
 ## ⚡ Tech Arsenal
 
