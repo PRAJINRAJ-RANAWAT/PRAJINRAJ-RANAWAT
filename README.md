@@ -8,12 +8,12 @@
 
 ```
 
-                    ██████╗  ██████╗   █████╗       ██╗ ██╗ ███╗    ██╗ ██████╗  █████╗      ██╗
-                    ██╔══██╗ ██╔══██╗ ██╔══██╗      ██║ ██║ ████╗   ██║ ██╔══██╗██╔══██╗     ██║
-                    ██████╔╝ ██████╔╝ ███████║      ██║ ██║ ██╔██╗  ██║ ██████╔╝███████║     ██║
-                    ██╔═══╝  ██╔══██╗ ██╔══██║ ██   ██║ ██║ ██║╚██  ██║ ██╔══██╗██╔══██║██   ██║
-                    ██║      ██║  ██║ ██║  ██║ ╚█████╔╝ ██║ ██║  ██ ██║ ██║  ██║██║  ██║╚█████╔╝
-                    ╚═╝      ╚═╝  ╚═╝ ╚═╝  ╚═╝  ╚════╝  ╚═╝ ╚═╝  ╚════╝ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝
+                  ██████╗  ██████╗   █████╗       ██╗ ██╗ ███╗    ██╗ ██████╗   █████╗       ██╗
+                  ██╔══██╗ ██╔══██╗ ██╔══██╗      ██║ ██║ ████╗   ██║ ██╔══██╗ ██╔══██╗      ██║
+                  ██████╔╝ ██████╔╝ ███████║      ██║ ██║ ██╔██╗  ██║ ██████╔╝ ███████║      ██║
+                  ██╔═══╝  ██╔══██╗ ██╔══██║ ██   ██║ ██║ ██║╚██  ██║ ██╔══██╗ ██╔══██║ ██   ██║
+                  ██║      ██║  ██║ ██║  ██║ ╚█████╔╝ ██║ ██║  ██ ██║ ██║  ██║ ██║  ██║ ╚█████╔╝
+                  ╚═╝      ╚═╝  ╚═╝ ╚═╝  ╚═╝  ╚════╝  ╚═╝ ╚═╝  ╚════╝ ╚═╝  ╚═╝ ╚═╝  ╚═╝  ╚════╝
 ```
 
 <h3><code>{ building intelligent systems · one vector at a time }</code></h3>
@@ -219,8 +219,10 @@ class Prajinraj:
 
 ### LeetCode
 [![LeetCode](https://img.shields.io/badge/Peak_Rating-1773-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white)](#)
-
 ```
+
+
+
 Problems Solved : 450+
 Peak Rating     : 1773
 ```
@@ -232,6 +234,9 @@ Peak Rating     : 1773
 [![Codeforces](https://img.shields.io/badge/Rank-Pupil-1ba94c?style=for-the-badge&logo=codeforces&logoColor=white)](#)
 
 ```
+
+
+
 Rank     : Pupil
 Focus    : Algorithms
 ```
@@ -243,6 +248,9 @@ Focus    : Algorithms
 [![Udemy](https://img.shields.io/badge/Udemy-EC5252?style=for-the-badge&logo=udemy&logoColor=white)](#)
 
 ```
+
+
+
 LLM & GenAI Masterclass
 LangChain + HuggingFace
 ```
@@ -264,6 +272,18 @@ LangChain + HuggingFace
 <div align="center">
 
 ```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "mindmapNodeBgColor": "#161b22",
+    "mindmapNodeBorderColor": "#00d9ff",
+    "mindmapRootBgColor": "#0d1117",
+    "mindmapRootBorderColor": "#7c3aed",
+    "mindmapTextColor": "#ffffff",
+    "lineColor": "#7c3aed"
+  }
+}}%%
+
 mindmap
   root((Prajinraj))
     AI Systems
