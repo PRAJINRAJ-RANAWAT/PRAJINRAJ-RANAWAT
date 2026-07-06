@@ -56,7 +56,7 @@ class Prajinraj:
         self.name       = "Prajinraj Bhavesh Ranawat"
         self.location   = "Ahmedabad, Gujarat 🇮🇳"
         self.university = "PDEU, Gandhinagar"
-        self.cgpa       = 9.28
+        self.cgpa       = 9.35
         self.focus      = [
             "LLM Systems",
             "RAG Pipelines",
